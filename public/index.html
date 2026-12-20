@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LC9 — license checker studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>LC9</h1>
+  <p>Identify a license text, spot non-standard modifications, generate a
+     standard license file, and validate SPDX expressions. Everything runs
+     locally; nothing is uploaded anywhere.</p>
+</header>
+
+<main>
+  <section>
+    <h2>Identify</h2>
+    <textarea id="detect-input" rows="10" placeholder="Paste a LICENSE file here…"></textarea>
+    <div class="row">
+      <button id="detect-btn">Identify</button>
+      <span id="detect-summary" class="summary"></span>
+    </div>
+    <ul id="detect-warnings" class="warnings"></ul>
+  </section>
+
+  <section>
+    <h2>Generate</h2>
+    <div class="row">
+      <select id="gen-id"></select>
+      <input id="gen-holder" placeholder="Copyright holder">
+      <input id="gen-year" placeholder="Year" size="6">
+      <button id="gen-btn">Generate</button>
+      <button id="gen-copy" disabled>Copy</button>
+    </div>
+    <textarea id="gen-output" rows="12" readonly placeholder="Generated license text appears here."></textarea>
+    <p id="gen-error" class="error"></p>
+  </section>
+
+  <section>
+    <h2>SPDX expression</h2>
+    <div class="row">
+      <input id="spdx-input" placeholder="(MIT OR Apache-2.0)" size="34">
+      <button id="spdx-btn">Validate</button>
+      <span id="spdx-summary" class="summary"></span>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>LC9 is a checking tool, not legal advice. For long copyleft texts, take
+     the canonical wording from spdx.org.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
