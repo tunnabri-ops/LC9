@@ -1,0 +1,12 @@
+Custom License
+
+Copyright (c) 2026 Example Author
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software, to deal in the Software without restriction, subject to
+the following condition: no license is granted to Example Corp.
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
